@@ -1,0 +1,299 @@
+[
+  {
+    "Categoria": "Paises",
+    "Enunciado": "Cuall es la moneda oficial de Argentina?",
+    "Respuesta1": "Peso mexicano",
+    "Respuesta2": "Real brasileño",
+    "Respuesta3": "Peso argentino",
+    "Respuesta4": "Dolar estadounidense",
+    "RespuestaCorrecta": "Peso argentino"
+  },
+  {
+    "Categoria": "Espacio",
+    "Enunciado": "¿Cual es el satelite natural de la Tierra?",
+    "Respuesta1": "Europa",
+    "Respuesta2": "Titan",
+    "Respuesta3": "Luna",
+    "Respuesta4": "Oso",
+    "RespuestaCorrecta": "Luna"
+  },
+  {
+    "Categoria": "Plantas",
+    "Enunciado": "¿Que arbol es conocido por sus grandes flores blancas y su madera blanda?",
+    "Respuesta1": "Roble",
+    "Respuesta2": "Pino",
+    "Respuesta3": "Magnolia",
+    "Respuesta4": "Abedul",
+    "RespuestaCorrecta": "Magnolia"
+  },
+  {
+    "Categoria": "Naturaleza",
+    "Enunciado": "Cual es el desierto mas grande del mundo?",
+    "Respuesta1": "Sahara",
+    "Respuesta2": "Antartida",
+    "Respuesta3": "Gobi",
+    "Respuesta4": "Australiano",
+    "RespuestaCorrecta": "Antartida"
+  },
+  {
+    "Categoria": "Clima",
+    "Enunciado": "Que instrumento se utiliza para medir la velocidad del viento?",
+    "Respuesta1": "Barometro",
+    "Respuesta2": "Termometro",
+    "Respuesta3": "Anemometro",
+    "Respuesta4": "Higrometro",
+    "RespuestaCorrecta": "Anemometro"
+  },
+  {
+    "Categoria": "Arte",
+    "Enunciado": "\u00BFQui\u00E9n pint\u00F3 la Mona Lisa?",
+    "Respuesta1": "Rafael",
+    "Respuesta2": "Miguel \u00C1ngel",
+    "Respuesta3": "Leonardo da Vinci",
+    "Respuesta4": "Sandro Botticelli",
+    "RespuestaCorrecta": "Leonardo da Vinci"
+  },
+  {
+    "Categoria": "Paises",
+    "Enunciado": "\u00BFCu\u00E1l es el pa\u00EDs m\u00E1s poblado del mundo?",
+    "Respuesta1": "India",
+    "Respuesta2": "Estados Unidos",
+    "Respuesta3": "China",
+    "Respuesta4": "Indonesia",
+    "RespuestaCorrecta": "India"
+  },
+  {
+    "Categoria": "Espacio",
+    "Enunciado": "\u00BFCu\u00E1ntos planetas tiene nuestro sistema solar?",
+    "Respuesta1": "Siete",
+    "Respuesta2": "Ocho",
+    "Respuesta3": "Nueve",
+    "Respuesta4": "Diez",
+    "RespuestaCorrecta": "Ocho"
+  },
+  {
+    "Categoria": "Plantas",
+    "Enunciado": "\u00BFQu\u00E9 tipo de planta es un cactus?",
+    "Respuesta1": "\u00C1rbol",
+    "Respuesta2": "Arbusto",
+    "Respuesta3": "Suculenta",
+    "Respuesta4": "Enredadera",
+    "RespuestaCorrecta": "Suculenta"
+  },
+  {
+    "Categoria": "Naturaleza",
+    "Enunciado": "\u00BFCu\u00E1l es el lago m\u00E1s grande del mundo por superficie?",
+    "Respuesta1": "Lago Superior",
+    "Respuesta2": "Mar Caspio",
+    "Respuesta3": "Lago Victoria",
+    "Respuesta4": "Lago Hur\u00F3n",
+    "RespuestaCorrecta": "Mar Caspio"
+  },
+  {
+    "Categoria": "Clima",
+    "Enunciado": "\u00BFQu\u00E9 son las nubes cumulonimbus?",
+    "Respuesta1": "Nubes bajas y estratificadas",
+    "Respuesta2": "Nubes de lluvia y tormenta",
+    "Respuesta3": "Nubes altas y delgadas",
+    "Respuesta4": "Nubes medias y fibrosas",
+    "RespuestaCorrecta": "Nubes de lluvia y tormenta"
+  },
+  {
+    "Categoria": "Arte",
+    "Enunciado": "\u00BFQu\u00E9 estilo art\u00EDstico se caracteriza por la representaci\u00F3n de la luz y el color en pinceladas cortas?",
+    "Respuesta1": "Cubismo",
+    "Respuesta2": "Surrealismo",
+    "Respuesta3": "Impresionismo",
+    "Respuesta4": "Expresionismo",
+    "RespuestaCorrecta": "Impresionismo"
+  },
+  {
+    "Categoria": "Paises",
+    "Enunciado": "\u00BFCu\u00E1l es la capital de Canad\u00E1?",
+    "Respuesta1": "Toronto",
+    "Respuesta2": "Montreal",
+    "Respuesta3": "Ottawa",
+    "Respuesta4": "Vancouver",
+    "RespuestaCorrecta": "Ottawa"
+  },
+  {
+    "Categoria": "Espacio",
+    "Enunciado": "\u00BFCu\u00E1l es la estrella m\u00E1s cercana a nuestro sistema solar?",
+    "Respuesta1": "Sirio",
+    "Respuesta2": "Alfa Centauri",
+    "Respuesta3": "Vega",
+    "Respuesta4": "Betelgeuse",
+    "RespuestaCorrecta": "Alfa Centauri"
+  },
+  {
+    "Categoria": "Plantas",
+    "Enunciado": "\u00BFQu\u00E9 parte de la flor se convierte en fruto?",
+    "Respuesta1": "P\u00E9talo",
+    "Respuesta2": "S\u00E9palo",
+    "Respuesta3": "Ovario",
+    "Respuesta4": "Estambre",
+    "RespuestaCorrecta": "Ovario"
+  },
+  {
+    "Categoria": "Naturaleza",
+    "Enunciado": "\u00BFCu\u00E1l es el gas m\u00E1s abundante en la atm\u00F3sfera terrestre?",
+    "Respuesta1": "Ox\u00EDgeno",
+    "Respuesta2": "Di\u00F3xido de carbono",
+    "Respuesta3": "Nitr\u00F3geno",
+    "Respuesta4": "Arg\u00F3n",
+    "RespuestaCorrecta": "Nitr\u00F3geno"
+  },
+  {
+    "Categoria": "Clima",
+    "Enunciado": "\u00BFQu\u00E9 es la niebla?",
+    "Respuesta1": "Lluvia ligera",
+    "Respuesta2": "Nubes bajas que tocan el suelo",
+    "Respuesta3": "Hielo en forma de agujas",
+    "Respuesta4": "Nieve granulada",
+    "RespuestaCorrecta": "Nubes bajas que tocan el suelo"
+  },
+  {
+    "Categoria": "Arte",
+    "Enunciado": "\u00BFQu\u00E9 famoso pintor tiene un periodo conocido como su \u0027periodo azul\u0027?",
+    "Respuesta1": "Salvador Dal\u00ED",
+    "Respuesta2": "Pablo Picasso",
+    "Respuesta3": "Henri Matisse",
+    "Respuesta4": "Joan Mir\u00F3",
+    "RespuestaCorrecta": "Pablo Picasso"
+  },
+  {
+    "Categoria": "Paises",
+    "Enunciado": "\u00BFEn qu\u00E9 continente se encuentra el pa\u00EDs de Egipto?",
+    "Respuesta1": "Asia",
+    "Respuesta2": "\u00C1frica",
+    "Respuesta3": "Europa",
+    "Respuesta4": "Am\u00E9rica",
+    "RespuestaCorrecta": "\u00C1frica"
+  },
+  {
+    "Categoria": "Espacio",
+    "Enunciado": "\u00BFCu\u00E1l es el segundo planeta de nuestro sistema solar?",
+    "Respuesta1": "Marte",
+    "Respuesta2": "Venus",
+    "Respuesta3": "Mercurio",
+    "Respuesta4": "J\u00FApiter",
+    "RespuestaCorrecta": "Venus"
+  },
+  {
+    "Categoria": "Plantas",
+    "Enunciado": "\u00BFQu\u00E9 se obtiene de la savia del \u00E1rbol de arce?",
+    "Respuesta1": "Caucho",
+    "Respuesta2": "Jarabe de arce",
+    "Respuesta3": "Resina",
+    "Respuesta4": "Corcho",
+    "RespuestaCorrecta": "Jarabe de arce"
+  },
+  {
+    "Categoria": "Naturaleza",
+    "Enunciado": "\u00BFCu\u00E1l es el felino m\u00E1s grande del mundo?",
+    "Respuesta1": "Le\u00F3n",
+    "Respuesta2": "Tigre",
+    "Respuesta3": "Jaguar",
+    "Respuesta4": "Leopardo",
+    "RespuestaCorrecta": "Tigre"
+  },
+  {
+    "Categoria": "Clima",
+    "Enunciado": "\u00BFQu\u00E9 es un hurac\u00E1n?",
+    "Respuesta1": "Una tormenta de nieve",
+    "Respuesta2": "Una tormenta tropical con vientos fuertes",
+    "Respuesta3": "Una erupci\u00F3n volc\u00E1nica",
+    "Respuesta4": "Un terremoto",
+    "RespuestaCorrecta": "Una tormenta tropical con vientos fuertes"
+  },
+  {
+    "Categoria": "Arte",
+    "Enunciado": "\u00BFQui\u00E9n escribi\u00F3 la obra \u0027Romeo y Julieta\u0027?",
+    "Respuesta1": "William Shakespeare",
+    "Respuesta2": "Jane Austen",
+    "Respuesta3": "Charles Dickens",
+    "Respuesta4": "George Orwell",
+    "RespuestaCorrecta": "William Shakespeare"
+  },
+  {
+    "Categoria": "Paises",
+    "Enunciado": "\u00BFCu\u00E1l es la capital de Australia?",
+    "Respuesta1": "S\u00EDdney",
+    "Respuesta2": "Melbourne",
+    "Respuesta3": "Canberra",
+    "Respuesta4": "Brisbane",
+    "RespuestaCorrecta": "Canberra"
+  },
+  {
+    "Categoria": "Espacio",
+    "Enunciado": "\u00BFQu\u00E9 es un agujero negro?",
+    "Respuesta1": "Una estrella muy brillante",
+    "Respuesta2": "Una regi\u00F3n del espacio con gravedad extremadamente fuerte",
+    "Respuesta3": "Un planeta sin luz",
+    "Respuesta4": "Un conjunto de asteroides",
+    "RespuestaCorrecta": "Una regi\u00F3n del espacio con gravedad extremadamente fuerte"
+  },
+  {
+    "Categoria": "Plantas",
+    "Enunciado": "\u00BFQu\u00E9 es el xilema en una planta?",
+    "Respuesta1": "Tejido que transporta az\u00FAcares",
+    "Respuesta2": "Tejido que transporta agua y nutrientes",
+    "Respuesta3": "Capa protectora externa",
+    "Respuesta4": "\u00D3rgano reproductivo",
+    "RespuestaCorrecta": "Tejido que transporta agua y nutrientes"
+  },
+  {
+    "Categoria": "Naturaleza",
+    "Enunciado": "\u00BFCu\u00E1l es el oc\u00E9ano m\u00E1s grande del mundo?",
+    "Respuesta1": "Oc\u00E9ano Atl\u00E1ntico",
+    "Respuesta2": "Oc\u00E9ano \u00CDndico",
+    "Respuesta3": "Oc\u00E9ano Pac\u00EDfico",
+    "Respuesta4": "Oc\u00E9ano \u00C1rtico",
+    "RespuestaCorrecta": "Oc\u00E9ano Pac\u00EDfico"
+  },
+  {
+    "Categoria": "Clima",
+    "Enunciado": "\u00BFQu\u00E9 es el ozono?",
+    "Respuesta1": "Un gas que causa la lluvia \u00E1cida",
+    "Respuesta2": "Una forma de ox\u00EDgeno que protege de la radiaci\u00F3n UV",
+    "Respuesta3": "Un gas de efecto invernadero muy potente",
+    "Respuesta4": "Un componente principal del aire que respiramos",
+    "RespuestaCorrecta": "Una forma de ox\u00EDgeno que protege de la radiaci\u00F3n UV"
+  },
+  {
+    "Categoria": "Arte",
+    "Enunciado": "\u00BFQui\u00E9n compuso la \u00F3pera \u0027Carmen\u0027?",
+    "Respuesta1": "Giuseppe Verdi",
+    "Respuesta2": "Wolfgang Amadeus Mozart",
+    "Respuesta3": "Georges Bizet",
+    "Respuesta4": "Richard Wagner",
+    "RespuestaCorrecta": "Georges Bizet"
+  },
+  {
+    "Categoria": "Paises",
+    "Enunciado": "\u00BFCu\u00E1l es el r\u00EDo m\u00E1s largo de Am\u00E9rica del Sur?",
+    "Respuesta1": "R\u00EDo Paran\u00E1",
+    "Respuesta2": "R\u00EDo Orinoco",
+    "Respuesta3": "R\u00EDo Amazonas",
+    "Respuesta4": "R\u00EDo de la Plata",
+    "RespuestaCorrecta": "R\u00EDo Amazonas"
+  },
+  {
+    "Categoria": "Espacio",
+    "Enunciado": "\u00BFQu\u00E9 es una nebulosa?",
+    "Respuesta1": "Un planeta enano",
+    "Respuesta2": "Una nube gigante de gas y polvo en el espacio",
+    "Respuesta3": "Un cintur\u00F3n de asteroides",
+    "Respuesta4": "Una estrella fugaz",
+    "RespuestaCorrecta": "Una nube gigante de gas y polvo en el espacio"
+  },
+  {
+    "Categoria": "Plantas",
+    "Enunciado": "\u00BFQu\u00E9 son las angiospermas?",
+    "Respuesta1": "Plantas sin flores",
+    "Respuesta2": "Plantas con flores y frutos",
+    "Respuesta3": "Hongos",
+    "Respuesta4": "Algas",
+    "RespuestaCorrecta": "Plantas con flores y frutos"
+  }
+]

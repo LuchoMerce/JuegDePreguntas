@@ -1,0 +1,28 @@
+g:\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.GeneratedMSBuildEditorConfig.editorconfig
+g:\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.AssemblyInfoInputs.cache
+g:\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.AssemblyInfo.cs
+g:\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.csproj.CoreCompileInputs.cache
+g:\PROGRAMACION\JuegodePreguntas\bin\Debug\net9.0\JuegodePreguntas.exe
+G:\PROGRAMACION\JuegodePreguntas\bin\Debug\net9.0\JuegodePreguntas.deps.json
+G:\PROGRAMACION\JuegodePreguntas\bin\Debug\net9.0\JuegodePreguntas.runtimeconfig.json
+g:\PROGRAMACION\JuegodePreguntas\bin\Debug\net9.0\JuegodePreguntas.dll
+g:\PROGRAMACION\JuegodePreguntas\bin\Debug\net9.0\JuegodePreguntas.pdb
+g:\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.dll
+g:\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\refint\JuegodePreguntas.dll
+g:\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.pdb
+G:\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.genruntimeconfig.cache
+G:\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\ref\JuegodePreguntas.dll
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\bin\Debug\net9.0\JuegodePreguntas.exe
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\bin\Debug\net9.0\JuegodePreguntas.deps.json
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\bin\Debug\net9.0\JuegodePreguntas.runtimeconfig.json
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\bin\Debug\net9.0\JuegodePreguntas.dll
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\bin\Debug\net9.0\JuegodePreguntas.pdb
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.GeneratedMSBuildEditorConfig.editorconfig
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.AssemblyInfoInputs.cache
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.AssemblyInfo.cs
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.csproj.CoreCompileInputs.cache
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.dll
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\refint\JuegodePreguntas.dll
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.pdb
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\JuegodePreguntas.genruntimeconfig.cache
+D:\Cosas\Programacion - Carrera\2 año 1er cuatrimestre\Programacion lll\PROGRAMACION\JuegodePreguntas\obj\Debug\net9.0\ref\JuegodePreguntas.dll
